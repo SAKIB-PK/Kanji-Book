@@ -49,7 +49,7 @@ function go(t) {
 document.querySelectorAll("nav button").forEach((b) => (b.onclick = () => go(b.dataset.t)));
 function setup() {
   v.innerHTML = `<label for="md">উত্তর দেওয়ার ধরন</label><select id="md"><option value="r">Furigana (読み方) বাছাই</option><option value="b">বাংলা অর্থ বাছাই</option><option value="s">বাক্যে শূন্যস্থান পূরণ (শব্দ ১–৪৫)</option><option value="t">Furigana লিখে উত্তর</option></select>
-<h2>সব শব্দ থেকে (Shuffle)</h2><label for="n">প্রশ্ন সংখ্যা</label><select id="n"><option>20</option><option>50</option><option>100</option><option value="${W.length}">${W.length} (সব)</option></select><div class="row"><button class="go" id="a">পরীক্ষা শুরু</button></div>
+<h2>সব শব্দ থেকে (Shuffle)</h2><label for="n">প্রশ্ন সংখ্যা</label><select id="n"><option>5</option><option>10</option><option>20</option><option>50</option><option>100</option><option value="${W.length}">${W.length} (সব)</option></select><div class="row"><button class="go" id="a">পরীক্ষা শুরু</button></div>
 <h2>Part অনুযায়ী</h2><select id="p" aria-label="Part">${parts()}</select><div class="row"><button class="go" id="b">এই Part-এর পরীক্ষা</button></div>
 ${S.wrong.length ? `<div class="row"><button id="c">ভুল করা শব্দ আবার দিন (${S.wrong.length})</button></div>` : ""}`;
   const md = () => $("#md").value;
